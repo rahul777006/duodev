@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>DuoDev Studio | Scalable Web &amp; Mobile Solutions</title>
+
+    <!-- Primary SEO Tags -->
+    <meta name="title" content="DuoDev Studio | Scalable Web &amp; Mobile Solutions">
+    <meta name="description"
+        content="DuoDev Studio builds high-performance web applications, mobile apps, and custom workflow automation solutions designed to scale your operations.">
+    <meta name="keywords"
+        content="web development, mobile apps, custom software, workflow automation, e-commerce, CRM, portfolio, developers">
+    <meta name="author" content="DuoDev Studio">
+
+    <!-- Open Graph / Facebook / LinkedIn / Discord -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" id="og-url" content="">
+    <meta property="og:title" content="DuoDev Studio | Scalable Web &amp; Mobile Solutions">
+    <meta property="og:description"
+        content="DuoDev Studio builds high-performance web applications, mobile apps, and custom workflow automation solutions designed to scale your operations.">
+    <meta property="og:image" id="og-image" content="images/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" id="twitter-url" content="">
+    <meta property="twitter:title" content="DuoDev Studio | Scalable Web &amp; Mobile Solutions">
+    <meta property="twitter:description"
+        content="DuoDev Studio builds high-performance web applications, mobile apps, and custom workflow automation solutions designed to scale your operations.">
+    <meta property="twitter:image" id="twitter-image" content="images/og-image.png">
+
+    <!-- Dynamic SEO Resolution Script -->
+    <script>
+        (function () {
+            try {
+                const origin = window.location.origin;
+                const pathname = window.location.pathname;
+                const fullUrl = window.location.href;
+                const folderPath = origin + pathname.substring(0, pathname.lastIndexOf('/') + 1);
+
+                const ogUrl = document.getElementById('og-url');
+                if (ogUrl) ogUrl.setAttribute('content', fullUrl);
+
+                const twitterUrl = document.getElementById('twitter-url');
+                if (twitterUrl) twitterUrl.setAttribute('content', fullUrl);
+
+                const ogImg = document.getElementById('og-image');
+                if (ogImg) ogImg.setAttribute('content', folderPath + ogImg.getAttribute('content'));
+
+                const twImg = document.getElementById('twitter-image');
+                if (twImg) twImg.setAttribute('content', folderPath + twImg.getAttribute('content'));
+            } catch (e) {
+                console.error('SEO resolution failed:', e);
+            }
+        })();
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='30' fill='%236e31dd'/><text x='50%' y='56%' font-size='45' font-family='Arial, sans-serif' font-weight='bold' fill='white' text-anchor='middle'>DD</text><path d='M 30 70 Q 50 85 70 70' stroke='white' stroke-width='8' stroke-linecap='round' fill='none'/></svg>">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#091f21",
+                        "on-secondary": "#ffffff",
+                        "mint-accent": "#D1FADF",
+                        "on-surface-variant": "#4a4455",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "deep-space": "#0F0715",
+                        "surface": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary-fixed": "#24005b",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#ccc3d7",
+                        "on-error": "#ffffff",
+                        "primary": "#6e31dd",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#7034df",
+                        "outline": "#7b7486",
+                        "on-tertiary-container": "#f4feff",
+                        "primary-container": "#8750f7",
+                        "tertiary": "#4a5f62",
+                        "primary-fixed": "#eaddff",
+                        "tertiary-fixed-dim": "#b4cbce",
+                        "inverse-primary": "#d1bcff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container": "#edeeef",
+                        "surface-container-high": "#e7e8e9",
+                        "on-primary-fixed-variant": "#5703c7",
+                        "tertiary-fixed": "#d0e7ea",
+                        "tertiary-container": "#63787b",
+                        "secondary-container": "#cdb5ff",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f8f9fa",
+                        "secondary-fixed-dim": "#d2bcff",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#d1bcff",
+                        "on-surface": "#191c1d",
+                        "error-container": "#ffdad6",
+                        "on-background": "#191c1d",
+                        "background": "#f8f9fa",
+                        "secondary-fixed": "#eaddff",
+                        "on-secondary-fixed": "#230b4d",
+                        "secondary": "#685395",
+                        "on-primary-container": "#fffbff",
+                        "on-secondary-fixed-variant": "#4f3b7b",
+                        "on-tertiary-fixed-variant": "#364a4d",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#584384",
+                        "surface-container-highest": "#e1e3e4",
+                        "lavender-mist": "#F4EBFF"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "margin-mobile": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Sora"],
+                        "label-md": ["Inter"],
+                        "display-lg-mobile": ["Sora"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Sora"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Sora"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(241, 241, 241, 0.5);
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(135, 80, 247, 0.05), transparent 40%),
+                radial-gradient(circle at bottom left, rgba(110, 49, 221, 0.05), transparent 40%);
+        }
+
+        .hover-lift {
+            transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+
+        /* Custom Soothing Cursor styles */
+        @media (hover: hover) and (pointer: fine) {
+
+            html,
+            body,
+            a,
+            button,
+            input,
+            select,
+            textarea,
+            [role="button"],
+            .hover-lift {
+                cursor: none !important;
+            }
+
+            .custom-cursor-dot {
+                width: 8px;
+                height: 8px;
+                background-color: #6e31dd;
+                border-radius: 50%;
+                position: fixed;
+                transform: translate(-50%, -50%);
+                pointer-events: none;
+                z-index: 9999;
+                opacity: 0;
+                transition: opacity 0.3s ease, width 0.2s, height 0.2s, background-color 0.2s;
+            }
+
+            .custom-cursor-outline {
+                width: 40px;
+                height: 40px;
+                border: 2px solid rgba(110, 49, 221, 0.4);
+                border-radius: 50%;
+                position: fixed;
+                transform: translate(-50%, -50%);
+                pointer-events: none;
+                z-index: 9998;
+                opacity: 0;
+                transition: opacity 0.3s ease, width 0.3s ease-out, height 0.3s ease-out, background-color 0.3s ease-out, border-color 0.3s ease-out;
+            }
+
+            /* Hover state for interactive items */
+            .custom-cursor-hover .custom-cursor-dot {
+                width: 4px;
+                height: 4px;
+                background-color: #6e31dd;
+            }
+
+            .custom-cursor-hover .custom-cursor-outline {
+                width: 55px;
+                height: 55px;
+                background-color: rgba(110, 49, 221, 0.08);
+                border-color: rgba(110, 49, 221, 0.8);
+            }
+
+            /* Click / Active state */
+            .custom-cursor-active .custom-cursor-outline {
+                width: 30px;
+                height: 30px;
+                background-color: rgba(110, 49, 221, 0.2);
+                border-color: rgba(110, 49, 221, 1);
+            }
+
+            /* Infinite Marquee Running Text styles */
+            @keyframes marquee {
+                0% {
+                    transform: translateX(0);
+                }
+
+                100% {
+                    transform: translateX(-50%);
+                }
+            }
+
+            .animate-marquee {
+                display: flex;
+                width: max-content;
+                gap: 4rem;
+                animation: marquee 30s linear infinite;
+            }
+
+            .animate-marquee>div {
+                flex-shrink: 0;
+            }
+
+            .animate-marquee:hover {
+                animation-play-state: paused;
+            }
+    </style>
+</head>
+
+<body class="text-on-surface">
+    <!-- Custom Cursor elements -->
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-outline"></div>
+
+    <!-- TopNavBar -->
+    <header
+        class="sticky top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto bg-surface/80 backdrop-blur-xl shadow-[0_10px_30px_rgba(135,80,247,0.08)]">
+        <div class="font-headline-sm text-headline-sm font-bold text-primary">DuoDev</div>
+        <nav class="hidden md:flex gap-8 items-center">
+            <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+                href="#home">Home</a>
+            <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+                href="#projects">Projects</a>
+            <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+                href="#services">Services</a>
+            <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+                href="#automation">Automation</a>
+            <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors"
+                href="#about">About</a>
+        </nav>
+        <a class="hidden bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-md text-label-md hover:scale-[1.02] transition-transform duration-200 active:scale-95"
+            href="#contact">Hire Us</a>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section
+            class="relative overflow-hidden pt-24 pb-24 hero-gradient flex items-center justify-center min-h-[60vh]"
+            id="home">
+            <div
+                class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop text-center z-10 flex flex-col items-center">
+                <!-- <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-lavender-mist text-primary mb-8">
+                    <span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+                    <span class="font-label-md text-label-md uppercase tracking-wider font-semibold">Available for new
+                        projects</span>
+                </div> -->
+                <h1
+                    class="font-display-lg-mobile md:font-display-lg text-4xl md:text-6xl mb-6 leading-tight font-extrabold text-on-surface">
+                    We Build Apps That<br>
+                    <span class="text-primary">Grows Your Business.</span>
+                </h1>
+                <p class="font-body-lg text-lg md:text-xl text-on-surface-variant mb-10 max-w-2xl">
+                    <!-- DuoDev is a results-driven development duo.  -->
+                    We build high-performance web applications and mobile
+                    apps designed to automate your workflows, maximize conversions, and scale your operations.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
+                    <a class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md text-center hover:scale-[1.02] transition-transform shadow-lg hover:shadow-primary/30"
+                        href="#projects">View Portfolio</a>
+                    <a class="bg-surface-container-lowest border border-outline-variant px-8 py-4 rounded-full font-label-md text-label-md text-center hover:bg-surface-container transition-colors"
+                        href="#services">Let's Talk Results</a>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="py-20 bg-background border-t border-outline-variant/10" id="projects">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="text-center mb-16">
+                    <span
+                        class="bg-lavender-mist text-primary px-4 py-1.5 rounded-full font-label-sm text-label-sm mb-4 inline-block font-semibold">Case
+                        Studies</span>
+                    <h2 class="font-display-lg text-3xl md:text-5xl text-on-surface mb-4 font-bold">Solutions in <span
+                            class="text-primary">Action</span></h2>
+                    <p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">A showcase of our high-fidelity
+                        digital products built to scale user engagement and business revenue.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Miglior Education -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="Miglior Education"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="images/web-miglore.webp">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">Miglior Education</h3>
+                                <span
+                                    class="bg-mint-accent text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold">EdTech
+                                </span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Interactive e-learning platform
+                                featuring online course enrollment, comprehensive student dashboards, and automated
+                                certifications.</p>
+                            <a href="https://miglioreducation.com/" target="_blank" rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Aqeedat -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="Aqeedat"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida/AP1WRLvHbJDd2TOR_wWpJQiwrVfSGmCHHjFXoiIk9DdhIg0ProZu7RclwPL38ApWqGCrcxwmPDtmt9cYre-e6MgBTtHopFz8rCL90yfNpHJ4d_VVESxCahsi4V-CbiWw64NsbKZZkRvz-uN4SQO1FmTxzTwQmXedsQ-JAoLJ8ns09duW2hDyGLpWwIN4zkSnJrIHUFywtPnE-dfyfHpPp0wqstObFEf2xLzZdu4R2SKkP2LywJxvr8tVOvJRSd8">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">Aqeedat</h3>
+                                <span
+                                    class="bg-lavender-mist text-primary px-3 py-1 rounded-full text-[10px] font-bold">E-Commerce
+                                    Store</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Frictionless apparel store with
+                                integrated digital wallets and automated courier shipping systems.</p>
+                            <a href="http://aqeedat.co.in/" target="_blank" rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Sports Nebula -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="Sports Nebula"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida/AP1WRLuQ_KBFRkWPc179MpkfNA9RdBLIT9bSLbeoQ783vclDyqbiW5nbbPBsEFD82vvWiyrWsgDqMeSnzg4_0exDMWcw9oTy7mAYtrEFBCreF-d6Tr3Jez0QODQZKieDyGC1JxR32GpFxSbcYysGkaAB6bxep7eu_TQyPyc5oSQViDOfwDbQeU8cLbMfhxklkwGNXQx4iWOiZaH26de4KRVVn9xTfmwhixhkJ7CDXPgdBsQgcw3C_6xkIZmy-A">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">Sports Nebula</h3>
+                                <span
+                                    class="bg-lavender-mist text-primary px-3 py-1 rounded-full text-[10px] font-bold">B2B
+                                    Portal</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Wholesale order system with
+                                tiered bulk pricing engines, instant invoice generation, and account manager dashboards.
+                            </p>
+                            <a href="https://play.google.com/store/apps/details?id=com.SportsNebulaUser.app"
+                                target="_blank" rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Sethi Telecom -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="Sethi Telecom"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="images/app-sethi.webp">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">Sethi Telecom</h3>
+                                <span
+                                    class="bg-mint-accent text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold">Retail
+                                    App</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">High-retention mobile app
+                                designed to drive offline store visits and increase repeat purchase rates.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.sethiTelecom.App&hl=en_IN"
+                                target="_blank" rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- BCU Online -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="BCU Online"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida/AP1WRLukbkRFnoyfLymxJFlnnEp9AHjapFhNwwn2T0WX3rPWmBAPpuGqqFDvGuoAYftQWzWAbiIZE3tAUeHUfoR4T9FYU7oBqgTas9UUERqBVMP-NqDvD93F6OqJ-bfhNO8-welmRyaADIdSLd17Eh8TLiRH04DU5FTm1aTzbDnbHwDMv955JE9a6clPwmoOl0bOOPhQf4l8ETyNFyCiONnq7wpSsdo_NtYJJG0SHZwi7zLg0mTwilw6QUFRKvo">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">BCU Online</h3>
+                                <span
+                                    class="bg-mint-accent text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold">EdTech</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Comprehensive learning platform
+                                with automated grading, student progress trackers, and offline study modes.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.bcuuk.app" target="_blank"
+                                rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- RKI Auto Parts App -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="RKI Auto Parts App"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="images/app-rki.webp">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">RKI Auto Parts</h3>
+                                <span
+                                    class="bg-mint-accent text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold">B2B
+                                    Automotive</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Robust B2B mobile application
+                                for catalog searching, real-time inventory management, and auto parts ordering.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.rkiAutoPartsApp" target="_blank"
+                                rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Bakers Need (BNBA) -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="Bakers Need (BNBA)"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida/AP1WRLuU35APmMTc0f4Nn8iBoVkp73vHw0U-nWtYIl32SYL3KIy5S43vBoBjAU1mseTETvAlOhM6z-IfexnWENl5HImnnJz4t2SB_ftRj5am40JfJ9HI6b8icw47vv6bfyvAkBoz2H721y15u6uuzOColglT1sAiCx4zO7DxxKMjYxzZuhrmdEKp1BOCnGh51hE5i4gHDNNRzMWbDIB2-_WaPrYnjVl7GpK6YhuFNukmKDtU1HIaYahFjHcv0LE">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">Bakers Need (BNBA)</h3>
+                                <span
+                                    class="bg-lavender-mist text-primary px-3 py-1 rounded-full text-[10px] font-bold">Bakery
+                                    Shop</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">A delightful online bakery
+                                store featuring a beautiful product catalog, custom order booking, and a smooth checkout
+                                experience.</p>
+                            <a href="https://bakersneedbyankush.com/" target="_blank" rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Bodywala -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="Bodywala"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida/AP1WRLvsDylHvc5PB9riec_HOXwpRxz68I9bzjNKG3x2e8hd-gaxBADQDEkZQ7rfBQsHb2P38mNAxtnLNQB409owLk2LB23uG04P41WIL0U3lSgDtU_moaJB5hCjF6oyN_Rl4v2KzcioHPLoJtBCEaG4hnuWcizidPdeqouYf-Yzqwg3fr2QL3dFyNj5PJsZfkXJ5XLUKRbMo6d9r6rHZOZ2YkY1FG5dHZBEoM1xUnKUfQw1CJAenR2yFCuqtnM">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">Bodywala</h3>
+                                <span
+                                    class="bg-mint-accent text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold">Custom
+                                    Web App</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">High-performance supplement
+                                platform featuring custom nutritional algorithms and live delivery tracking.</p>
+                            <button
+                                class="w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</button>
+                        </div>
+                    </div>
+
+                    <!-- Madaanshop -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="Madaanshop"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida/AP1WRLuv_KwyjaBdqzv4FExTbYiT8RTkgGqWEDTs03Gyc0BSoJ-1pa5ekIBz6Mk5pgcPHDpbWCs3j-YcY5MrROEe0B_SFToD_pFjg6xzEX4mDI3Xj3uBhSRjENspF9YPU7Seg0mZdP73ojNvNQHjUtCvwSgQG5iE4qZM2m7tM3y6UqZqtbhBevT82mep2mViN6iL98pbcgunhY3ImZyPoVZfYvsR-sTyysjtQNy3nt-tRUEEFUg9dB2LfGSPTw">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">Madaanshop</h3>
+                                <span
+                                    class="bg-lavender-mist text-primary px-3 py-1 rounded-full text-[10px] font-bold">Logistics</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Fashion retail system featuring
+                                live inventory updates, multi-warehouse sync, and courier integrations.</p>
+                            <button
+                                class="w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</button>
+                        </div>
+                    </div>
+
+                    <!-- State Sports -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="State Sports"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="https://lh3.googleusercontent.com/aida/AP1WRLtG7SWpEQPlKnx3KVgCKON_rwEauwFp5SwR2n1QUfHS4fZY_ZR4C4vKH3Zzo6QJbYNgACAPTtuUA3Lr8Y1fiWRk5pXD5pK0m2LaYwVNZ3YuYy2pnz3treqmkHn3QdV7l7N5ND2B-PqkN34T9UfaXjDf32xlvp-bL6u2qYi7aTtFKoEt42HngQmen0kIGTPSgQCqNTW-tU29lmVFRzDcJEkfdB_5C8avbByN5y7UDPAQ4DtNqhRJvCiuAg">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">State Sports</h3>
+                                <span
+                                    class="bg-lavender-mist text-primary px-3 py-1 rounded-full text-[10px] font-bold">Event
+                                    Portal</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">A centralized portal that
+                                simplifies sports tournament bookings and registration processes.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.sssjalandhar" target="_blank"
+                                rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Om Mart App -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="Om Mart App"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="images/app-ommart.webp">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">Om Mart App</h3>
+                                <span
+                                    class="bg-lavender-mist text-primary px-3 py-1 rounded-full text-[10px] font-bold">Hyperlocal
+                                    Grocery</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Frictionless hyperlocal grocery
+                                delivery application with smart shopping lists, automated checkout, and live order
+                                tracking.</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.ommartApp" target="_blank"
+                                rel="noopener noreferrer"
+                                class="block text-center w-full py-3 bg-surface-container-low text-primary font-label-md rounded-full group-hover:bg-primary group-hover:text-white transition-colors duration-300">View
+                                Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Many Successful CRMs (Finisher) -->
+                    <div
+                        class="group bg-white rounded-[24px] shadow-sm border border-outline-variant/30 overflow-hidden hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img alt="CRM"
+                                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+                                src="images/crm-all.webp">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-4">
+                                <h3 class="font-headline-sm text-headline-sm">And Many Successful CRMs</h3>
+                                <span
+                                    class="bg-mint-accent text-on-tertiary-fixed px-3 py-1 rounded-full text-[10px] font-bold">Custom
+                                    CRM</span>
+                            </div>
+                            <p class="text-on-surface-variant text-sm mb-6 line-clamp-2">Bespoke internal platforms,
+                                analytics dashboards, and automation portals engineered to power modern team workflows.
+                            </p>
+                            <a href="#automation"
+                                class="block text-center w-full py-3 bg-primary text-white font-label-md rounded-full hover:bg-primary-container transition-colors duration-300">Start
+                                Your Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-20 bg-surface-container-lowest border-b border-outline-variant/10">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center group">
+                        <div
+                            class="text-5xl md:text-7xl font-extrabold text-primary mb-2 group-hover:scale-110 transition-transform">
+                            5+</div>
+                        <div class="font-label-md text-label-md text-on-surface-variant font-semibold">Years of Proven
+                            ROI</div>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="text-5xl md:text-7xl font-extrabold text-primary mb-2 group-hover:scale-110 transition-transform">
+                            50+</div>
+                        <div class="font-label-md text-label-md text-on-surface-variant font-semibold">High-Performance
+                            Systems</div>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="text-5xl md:text-7xl font-extrabold text-primary mb-2 group-hover:scale-110 transition-transform">
+                            100%</div>
+                        <div class="font-label-md text-label-md text-on-surface-variant font-semibold">Client
+                            Satisfaction</div>
+                    </div>
+                    <div class="text-center group">
+                        <div
+                            class="text-5xl md:text-7xl font-extrabold text-primary mb-2 group-hover:scale-110 transition-transform">
+                            24/7</div>
+                        <div class="font-label-md text-label-md text-on-surface-variant font-semibold">Proactive
+                            Maintenance</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="py-24 bg-white" id="services">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="mb-16 text-center">
+                    <span
+                        class="inline-block px-4 py-1.5 rounded-full bg-lavender-mist text-primary font-label-md text-label-md mb-6 font-semibold">Expert
+                        Solutions</span>
+                    <h2 class="font-headline-md text-headline-md mb-4">Software Engineered to Deliver Results</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">We provide end-to-end
+                        development expertise focused on building high-performance, secure, and scalable digital
+                        solutions that protect user data and accelerate business growth.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                    <!-- Featured Web Dev -->
+                    <div
+                        class="md:col-span-8 glass-card rounded-[32px] p-8 md:p-12 shadow-sm group hover:border-primary/20 transition-all">
+                        <div class="flex flex-col h-full">
+                            <div class="flex justify-between items-start mb-12">
+                                <div
+                                    class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+                                    <span class="material-symbols-outlined text-4xl">language</span>
+                                </div>
+                                <span
+                                    class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant/60">Featured
+                                    Service</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md mb-4">Growth-Optimized Web Applications</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-8 max-w-xl">
+                                Custom-built web platforms engineered with robust security, high-performance speed, and
+                                intuitive layouts to deliver an exceptional user experience.
+                            </p>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                                <li class="flex items-center gap-3 font-label-md text-label-md"><span
+                                        class="material-symbols-outlined text-primary text-lg font-semibold">check_circle</span>
+                                    Intuitive UX &amp; Usability</li>
+                                <li class="flex items-center gap-3 font-label-md text-label-md"><span
+                                        class="material-symbols-outlined text-primary text-lg font-semibold">check_circle</span>
+                                    Enterprise-Grade Security</li>
+                                <li class="flex items-center gap-3 font-label-md text-label-md"><span
+                                        class="material-symbols-outlined text-primary text-lg font-semibold">check_circle</span>
+                                    High Conversion Rates</li>
+                                <li class="flex items-center gap-3 font-label-md text-label-md"><span
+                                        class="material-symbols-outlined text-primary text-lg font-semibold">check_circle</span>
+                                    Lightning Fast Performance</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- E-commerce -->
+                    <div
+                        class="md:col-span-4 bg-primary text-on-primary rounded-[32px] p-8 md:p-10 flex flex-col justify-between shadow-lg">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-white/20 flex items-center justify-center mb-8">
+                                <span class="material-symbols-outlined text-3xl">shopping_cart</span>
+                            </div>
+                            <h3 class="font-headline-sm text-headline-sm mb-4">High-Converting E-Commerce Stores</h3>
+                            <p class="font-body-md text-on-primary/80 mb-6">Beautifully designed e-commerce platforms
+                                featuring smooth checkout flows, secure payment gateways, and automated inventory sync
+                                to turn visitors into buyers 24/7.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-full bg-white/10 text-[12px]">Smooth Checkout</span>
+                            <span class="px-3 py-1 rounded-full bg-white/10 text-[12px]">Secure Payments</span>
+                        </div>
+                    </div>
+                    <!-- App Dev -->
+                    <div class="md:col-span-5 glass-card rounded-[32px] p-8 md:p-10 shadow-sm">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-mint-accent flex items-center justify-center text-on-tertiary-fixed mb-8">
+                            <span class="material-symbols-outlined text-3xl">phone_iphone</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm mb-4">High-Performance Mobile Apps</h3>
+                        <p class="font-body-md text-on-surface-variant">Secure, lightning-fast iOS and Android apps
+                            designed with bank-grade security to protect user data while delivering a smooth,
+                            high-retention experience.</p>
+                    </div>
+                    <!-- Custom Panels -->
+                    <div
+                        class="md:col-span-7 glass-card rounded-[32px] p-8 md:p-10 shadow-sm flex flex-col md:flex-row gap-8 items-center">
+                        <div class="flex-1">
+                            <div
+                                class="w-14 h-14 rounded-2xl bg-surface-container text-on-surface flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-3xl">dashboard_customize</span>
+                            </div>
+                            <h3 class="font-headline-sm text-headline-sm mb-4">Operational Workflow Automation</h3>
+                            <p class="font-body-md text-on-surface-variant">Bespoke company portals and operational
+                                dashboards built to automate manual tasks, track key metrics, and save hours of
+                                administrative overhead every single week.</p>
+                        </div>
+                        <div
+                            class="flex-1 bg-surface-container-low rounded-2xl p-6 border border-outline-variant/30 hidden md:block">
+                            <div class="space-y-4">
+                                <div class="h-2 w-3/4 bg-primary/20 rounded-full"></div>
+                                <div class="h-2 w-full bg-primary/10 rounded-full"></div>
+                                <div class="h-2 w-1/2 bg-primary/20 rounded-full"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Software & Automation Solutions Section -->
+        <section class="py-20 bg-deep-space text-white relative overflow-hidden" id="automation">
+            <!-- Background Radial Glows -->
+            <div
+                class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] pointer-events-none">
+            </div>
+            <div
+                class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-secondary/10 rounded-full blur-[120px] pointer-events-none">
+            </div>
+
+            <div
+                class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10 text-center mb-8">
+                <span
+                    class="inline-block px-4 py-1.5 rounded-full bg-white/10 text-lavender-mist font-label-md text-label-md mb-6 font-semibold tracking-wider">Custom
+                    Automation</span>
+                <h2 class="font-headline-md text-headline-md mb-4 text-3xl md:text-5xl font-bold">Powering Your
+                    Operations on <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-primary-fixed to-mint-accent">Autopilot</span>
+                </h2>
+                <p class="font-body-md text-body-md text-white/70 max-w-2xl mx-auto">We build bespoke workflow
+                    automation, internal portals, and secure database integrations designed to eliminate manual overhead
+                    and run your business processes continuously.</p>
+            </div>
+
+            <!-- Running Text / Marquee Section (Examples Showcase) -->
+            <div class="hidden md:block relative w-full overflow-hidden py-8 bg-white/5 border-y border-white/10 mt-8">
+                <!-- Fade overlays for edges -->
+                <div
+                    class="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-deep-space to-transparent z-10 pointer-events-none">
+                </div>
+                <div
+                    class="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-deep-space to-transparent z-10 pointer-events-none">
+                </div>
+
+                <div class="animate-marquee gap-16">
+                    <!-- Group 1 -->
+                    <div
+                        class="flex gap-16 shrink-0 whitespace-nowrap text-lg md:text-xl font-label-md text-lavender-mist/80 font-medium">
+                        <span>⚡ Automated multi-warehouse inventory sync</span>
+                        <span>💬 Real-time customer SMS &amp; email triggers</span>
+                        <span>📄 Dynamic PDF invoice &amp; report generators</span>
+                        <span>📊 Bespoke sales pipelines &amp; CRM dashboards</span>
+                        <span>🔍 Background data scrapers &amp; API aggregators</span>
+                        <span>⚙️ Scheduled data backups &amp; cron workers</span>
+                    </div>
+                    <!-- Group 2 (Duplicate for infinite loop) -->
+                    <div class="flex gap-16 shrink-0 whitespace-nowrap text-lg md:text-xl font-label-md text-lavender-mist/80 font-medium"
+                        aria-hidden="true">
+                        <span>⚡ Automated multi-warehouse inventory sync</span>
+                        <span>💬 Real-time customer SMS &amp; email triggers</span>
+                        <span>📄 Dynamic PDF invoice &amp; report generators</span>
+                        <span>📊 Bespoke sales pipelines &amp; CRM dashboards</span>
+                        <span>🔍 Background data scrapers &amp; API aggregators</span>
+                        <span>⚙️ Scheduled data backups &amp; cron workers</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Stack Section -->
+        <section class="py-24 bg-surface-container-lowest border-t border-outline-variant/10" id="about">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="glass-card rounded-[48px] p-8 md:p-16 shadow-sm border border-outline-variant/20">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <span
+                                class="bg-lavender-mist text-primary px-4 py-1.5 rounded-full font-label-sm text-label-sm mb-4 inline-block font-semibold">Engineered
+                                for success</span>
+                            <h2 class="font-headline-md text-headline-md mb-6">Delivering Robust Digital Products</h2>
+                            <p class="text-on-surface-variant font-body-lg mb-8">We combine high-performance software
+                                engineering with strategic product design to deliver solutions that help you scale
+                                without limits.</p>
+                            <div class="flex flex-wrap gap-3">
+                                <span
+                                    class="px-5 py-2 bg-white rounded-full border border-outline-variant font-label-md hover:border-primary hover:text-primary transition-all cursor-default">Conversion
+                                    Optimized</span>
+                                <span
+                                    class="px-5 py-2 bg-white rounded-full border border-outline-variant font-label-md hover:border-primary hover:text-primary transition-all cursor-default">Workflow
+                                    Automation</span>
+                                <span
+                                    class="px-5 py-2 bg-white rounded-full border border-outline-variant font-label-md hover:border-primary hover:text-primary transition-all cursor-default">UI/UX
+                                    Best Practices</span>
+                                <span
+                                    class="px-5 py-2 bg-white rounded-full border border-outline-variant font-label-md hover:border-primary hover:text-primary transition-all cursor-default">Robust
+                                    Data Security</span>
+                                <span
+                                    class="px-5 py-2 bg-white rounded-full border border-outline-variant font-label-md hover:border-primary hover:text-primary transition-all cursor-default">High-Performance
+                                    Cloud</span>
+                                <span
+                                    class="px-5 py-2 bg-white rounded-full border border-outline-variant font-label-md hover:border-primary hover:text-primary transition-all cursor-default">Exceptional
+                                    Usability</span>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div
+                                class="bg-lavender-mist/50 p-8 rounded-[32px] flex flex-col justify-between hover:scale-[1.02] transition-transform duration-300">
+                                <div>
+                                    <span class="material-symbols-outlined text-primary text-4xl mb-4">cloud</span>
+                                    <h4 class="font-label-md font-bold mb-2">Cloud Infrastructure</h4>
+                                </div>
+                                <p class="text-label-sm text-on-surface-variant">AWS &amp; secure cloud hosting
+                                    configured for zero-downtime, keeping your platform fast and secure 24/7.</p>
+                            </div>
+                            <div
+                                class="bg-mint-accent/50 p-8 rounded-[32px] flex flex-col justify-between hover:scale-[1.02] transition-transform duration-300">
+                                <div>
+                                    <span
+                                        class="material-symbols-outlined text-on-tertiary-fixed text-4xl mb-4">devices</span>
+                                    <h4 class="font-label-md font-bold mb-2">Client-Centric UX</h4>
+                                </div>
+                                <p class="text-label-sm text-on-surface-variant">Highly responsive design that ensures
+                                    your users get an elite, bug-free experience on any screen.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="py-20 bg-surface hidden" id="contact">
+            <div class="max-w-4xl mx-auto px-margin-mobile md:px-margin-desktop">
+                <div class="glass-card rounded-[32px] p-6 md:p-10 shadow-sm border border-outline-variant/30">
+                    <div class="text-center mb-10">
+                        <h2 class="text-3xl font-bold mb-4 text-on-surface">Let's work together!</h2>
+                        <p class="text-on-surface-variant max-w-lg mx-auto">We design and code beautifully simple things
+                            and we love what we do. Reach out to get started!</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10 border-b border-outline-variant/20 pb-8">
+                        <div class="flex items-center gap-4 justify-center md:justify-start">
+                            <div
+                                class="w-12 h-12 bg-lavender-mist text-primary rounded-xl flex items-center justify-center">
+                                <span class="material-symbols-outlined text-xl">call</span>
+                            </div>
+                            <div>
+                                <div class="text-xs text-on-surface-variant uppercase font-semibold">Phone</div>
+                                <div class="font-semibold text-base">+91 78143-47916</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 justify-center md:justify-start">
+                            <div
+                                class="w-12 h-12 bg-mint-accent text-on-tertiary-fixed rounded-xl flex items-center justify-center">
+                                <span class="material-symbols-outlined text-xl">mail</span>
+                            </div>
+                            <div>
+                                <div class="text-xs text-on-surface-variant uppercase font-semibold">Email</div>
+                                <div class="font-semibold text-base">rahul23note7@gmail.com</div>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="space-y-1"><label class="font-label-md text-xs">First Name</label><input
+                                    class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary/20"
+                                    placeholder="John" type="text"></div>
+                            <div class="space-y-1"><label class="font-label-md text-xs">Last Name</label><input
+                                    class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary/20"
+                                    placeholder="Doe" type="text"></div>
+                        </div>
+                        <div class="space-y-1"><label class="font-label-md text-xs">Email Address</label><input
+                                class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary/20"
+                                placeholder="john@example.com" type="email"></div>
+                        <div class="space-y-1"><label class="font-label-md text-xs">Choose Service</label><select
+                                class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary/20">
+                                <option>Web Development</option>
+                                <option>Mobile App Development</option>
+                                <option>Custom Admin Panels</option>
+                            </select></div>
+                        <div class="space-y-1"><label class="font-label-md text-xs">Message</label><textarea
+                                class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary/20"
+                                placeholder="How can we help?" rows="3"></textarea></div>
+                        <button
+                            class="w-full bg-primary text-on-primary py-4 rounded-xl font-label-md hover:scale-[1.01] active:scale-95 transition-all shadow-lg hover:shadow-primary/20"
+                            type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full py-6 px-margin-mobile md:px-margin-desktop bg-surface-container border-t border-outline-variant/30">
+        <div
+            class="max-w-container-max mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+            <div class="flex items-center gap-2">
+                <span class="font-headline-sm font-bold text-primary text-lg">DuoDev Studio</span>
+                <span class="text-xs text-on-surface-variant border-l border-outline-variant/50 pl-2">© 2026 DuoDev
+                    Studio</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-sm">
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-medium"
+                    href="#projects">Projects</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-medium"
+                    href="#services">Services</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-medium"
+                    href="#automation">Automation</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors font-medium"
+                    href="#about">Skills</a>
+            </div>
+        </div>
+    </footer>
+    <button
+        class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-white rounded-full shadow-xl flex items-center justify-center opacity-0 translate-y-10 transition-all duration-300 hover:scale-110 active:scale-95 z-50"
+        id="scrollToTop">
+        <span class="material-symbols-outlined">arrow_upward</span>
+    </button>
+    <script>
+        window.addEventListener('scroll', () => {
+            const btn = document.getElementById('scrollToTop');
+            if (window.scrollY > 500) {
+                btn.classList.remove('opacity-0', 'translate-y-10');
+                btn.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                btn.classList.add('opacity-0', 'translate-y-10');
+                btn.classList.remove('opacity-100', 'translate-y-0');
+            }
+        });
+
+        document.getElementById('scrollToTop').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Custom Cursor Logic
+        (function () {
+            // Only run cursor logic if device supports hover (ignores mobile/touch screens)
+            if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+                return;
+            }
+            const dot = document.querySelector('.custom-cursor-dot');
+            const outline = document.querySelector('.custom-cursor-outline');
+
+            if (dot && outline) {
+                let mouseX = 0;
+                let mouseY = 0;
+                let outlineX = 0;
+                let outlineY = 0;
+
+                const easing = 0.15;
+                let isVisible = false;
+
+                window.addEventListener('mousemove', (e) => {
+                    if (!isVisible) {
+                        dot.style.opacity = 1;
+                        outline.style.opacity = 1;
+                        isVisible = true;
+                    }
+                    mouseX = e.clientX;
+                    mouseY = e.clientY;
+
+                    dot.style.left = `${mouseX}px`;
+                    dot.style.top = `${mouseY}px`;
+                });
+
+                document.addEventListener('mouseleave', () => {
+                    dot.style.opacity = 0;
+                    outline.style.opacity = 0;
+                    isVisible = false;
+                });
+
+                document.addEventListener('mouseenter', () => {
+                    dot.style.opacity = 1;
+                    outline.style.opacity = 1;
+                    isVisible = true;
+                });
+
+                function updateOutline() {
+                    const dx = mouseX - outlineX;
+                    const dy = mouseY - outlineY;
+
+                    outlineX += dx * easing;
+                    outlineY += dy * easing;
+
+                    outline.style.left = `${outlineX}px`;
+                    outline.style.top = `${outlineY}px`;
+
+                    requestAnimationFrame(updateOutline);
+                }
+                requestAnimationFrame(updateOutline);
+
+                window.addEventListener('mousedown', () => {
+                    document.body.classList.add('custom-cursor-active');
+                });
+
+                window.addEventListener('mouseup', () => {
+                    document.body.classList.remove('custom-cursor-active');
+                });
+
+                const interactiveSelectors = 'a, button, input, select, textarea, [role="button"], .group, #scrollToTop';
+
+                function addHoverListeners() {
+                    const interactiveElements = document.querySelectorAll(interactiveSelectors);
+                    interactiveElements.forEach(el => {
+                        el.addEventListener('mouseenter', () => {
+                            document.body.classList.add('custom-cursor-hover');
+                        });
+                        el.addEventListener('mouseleave', () => {
+                            document.body.classList.remove('custom-cursor-hover');
+                        });
+                    });
+                }
+
+                addHoverListeners();
+
+                const observer = new MutationObserver(addHoverListeners);
+                observer.observe(document.body, { childList: true, subtree: true });
+            }
+        })();
+    </script>
+
+
+</body>
+
+</html>
